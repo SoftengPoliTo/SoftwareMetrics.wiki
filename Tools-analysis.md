@@ -8,6 +8,9 @@ Metrics calculated by each tool
 | Halstead Metrics Tool |      |      |                 |    |     x    |     |     |    |
 | Maintainability Index |      |      |                 |    |          |     |     |  x |
 
+<br>
+<br>
+
 Languages supported by each tool
 
 |                       | Rust | C/C++ | Other Languages |
