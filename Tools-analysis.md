@@ -19,4 +19,4 @@ Languages supported by each tool
 |   rust-code-analysis  |   x  |   x   |        x        |
 |          CCCC         |      |   x   |                 |
 | Halstead Metrics Tool |      |   x   |                 |
-| Maintainability Index |      |   x   |                 |
+| Maintainability Index |      |   x   |        x        |
