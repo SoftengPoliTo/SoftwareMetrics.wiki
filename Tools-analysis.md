@@ -6,7 +6,7 @@ Metrics calculated by each tool
 |   rust-code-analysis  |   x  |   x  | easy to compute |  x |     x    |     |     |    |
 |          CCCC         |      |      |                 |  x |          |  x  |  x  |    |
 | Halstead Metrics Tool |      |      |                 |    |     x    |     |     |    |
-| Maintainability Index |      |      |                 |    |          |     |     |  x |
+| Maintainability Index |   x  |   x  |        x        |  x |          |     |     |  x |
 
 <br>
 <br>
