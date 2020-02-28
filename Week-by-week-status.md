@@ -15,7 +15,7 @@
 - Remove `json` fields that could determine wrong comparisons, such as the filename field
 - Add tests to compare `json` diff produced by the same tools. We expect that for the same metrics there won't be differences.
 - (Low proability) Start to document the `rust-code-analysis`
-- (Low probability) Implement a dump_json for stdout and the `pretty` option  
+- (Low probability) Implement an stdout version of `dump_json` and the `pretty` option for `rust-code-analysis`  
 
 ### Problems
 - Difficulty to understand how to run tests, I would recommend to create a `Wiki` page with all the possible ideas for tests
