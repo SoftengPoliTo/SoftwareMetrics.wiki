@@ -2,7 +2,7 @@
 
 ### Done
 - Added all known `Git` submodules to `SoftwareMetrics`
-- Prepared `SoftwareMetrics` to compare C and Rust source codes
+- Prepared `SoftwareMetrics` to compare C and Rust code
 - Added an option to run only a subset of tools on `SoftwareMetrics`
 - Added an option to save a `json` file using the name of the output directory
 - Reformatted `SoftwareMetrics` code
