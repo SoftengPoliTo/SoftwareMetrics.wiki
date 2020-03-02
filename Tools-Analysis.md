@@ -4,9 +4,11 @@ Metrics calculated by each tool
 |:---------------------:|:----:|:----:|:---------------:|:--:|:--------:|:---:|:---:|:--:|
 |         Tokei         |   x  |   x  |        x        |    |          |     |     |    |
 |   rust-code-analysis  |   x  |   x  | easy to compute |  x |     x    |     |     |    |
-|          CCCC         |      |      |                 |  x |          | x(*)|  x  |    |
+|          CCCC         |      |      |                 |  x |          |x (*)|  x  |    |
 | Halstead Metrics Tool |      |      |                 |    |     x    |     |     |    |
 |         Lizard        |   x  |   x  |        x        |  x |          |     |     |  x |
+
+(*) CCCC computes only 4 of the 6 `C&K`'s metrics: CBO, DIT, NOC, WMC.
 
 <br>
 <br>
@@ -20,7 +22,3 @@ Languages supported by each tool
 |          CCCC         |      |   x   |                 |
 | Halstead Metrics Tool |      |   x   |                 |
 |         Lizard        |      |   x   |        x        |
-
-<br>
-
-(*) CCCC compute only 4 of the 6 metrics of C&K: CBO, DIT, NOC, WMC.
