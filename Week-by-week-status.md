@@ -29,7 +29,7 @@
 - Wrote a `bubble_sort` algorithm in `Rust` using a `C-like` syntax 
 - Added a test mode option to `analyzer` to output the standardized `json` files produced by different tools such that it is much easier to compare metrics
 - Added some tests to `SoftwareMetrics` that compares if `rust-code-analysis` and `tokei` LOC metrics are identical. Tests are run automatically using `GitHub Actions`
-- Defined the `json` standard that will be used for metrics comparisons
+- Defined the `json` standard that will be used for metric comparisons
 - Tried to reduce metrics ambiguity
 - Wrote a report to briefly explain `rust-code-analysis`
 
