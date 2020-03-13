@@ -34,7 +34,7 @@
 - Wrote a report to briefly explain `rust-code-analysis`
 
 ### To Do
-- Refactor the `json` file for the `rust-code-analysis`
+- Refactor the `json` file for the `rust-code-analysis` on `SoftwareMetrics`
 - Fix some bugs in `SoftwareMetrics`
 - Add more tests to compare metrics produced by different tools
 - Fix some bugs and wrong metrics in the `rust-code-analysis` codebase
@@ -44,6 +44,28 @@
 
 ### Problems
 - Understand notations used in literature for metrics
+
+## 2020-03-09 --> 2020-03-13
+
+### Done
+- Refactored the `json` file for the `rust-code-analysis` on `SoftwareMetrics`
+- Standardized every tools' output on `SoftwareMetrics`
+- Fixed bad formatted output for the producer mode on `SoftwareMetrics` 
+- Fixed some minor bugs on `SoftwareMetrics`
+- Extended `metric-diff` such that files and functions metrics are considered
+- Added tests to compare the same metrics but produced by different tools
+- Implemented the `CLOC` metric on `rust-code-analysis`
+- Fixed some wrong calculations for`SLOC` and `LLOC` metrics on `rust-code-analysis`
+- Extended the `README` on `rust-code-analysis`
+
+### To Do
+- Fix the `Halstead` metric
+- Try to make `SoftwareMetrics` tests pass
+- Improve the `rust-code-analysis` output using `Tokei` as example
+- (Medium proability) Start to document the `rust-code-analysis`
+- (Low probability) Implement an stdout version of `dump_json` and the `pretty` option for `rust-code-analysis`  
+
+### Problems
 
 ## Week-by-week template
 
