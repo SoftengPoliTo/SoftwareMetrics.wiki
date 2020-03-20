@@ -82,11 +82,12 @@
  
 
 ### To Do
+- Add `resampler.c` and other tests to `SoftwareMetrics`
+- Adjust the `LLOC` and implement the `LOC` on `rust-code-analysis`
 - Implement the `MI` metric
-- Implement the `NOM` metric
-- Start to implement the `STAT` metric
-- Add more tests to `SoftwareMetrics`
-- (Medium probability) Improve the `rust-code-analysis` output using `Tokei` as example
+- (Medium Probability) Implement the `NOM` metric
+- (Medium probability) Start to implement the `STAT` metric
+- (Low probability) Improve the `rust-code-analysis` output using `Tokei` as example
 - (Low probability) Start to document the `rust-code-analysis`
 - (Low probability) Implement an stdout version of `dump_json` on `rust-code-analysis`
 - (Low proability) Implement the `pretty` option on `rust-code-analysis`  
