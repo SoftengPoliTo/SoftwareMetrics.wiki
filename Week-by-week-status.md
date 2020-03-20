@@ -67,6 +67,32 @@
 
 ### Problems
 
+## 2020-03-16 --> 2020-03-20
+
+### Done
+- Fixed the `Halstead` suite on `rust-code-analysis`
+- Added two more metrics to the `Halstead` suite on `rust-code-analysis`
+- Renamed metrics according to the scientific literature on `rust-code-analysis`
+- Fixed `rust-code-analysis` build on `Windows`
+- Fixed a bug that prevented input json files to be loaded correctly on `SoftwareMetrics`
+- Refactored `SoftwareMetrics` README and Makefile
+- Made `SoftwareMetrics` test pass
+- Started to figure out how to oxidize tree-sitter-core
+- Started to implement the `MI` metric
+ 
+
+### To Do
+- Implement the `MI` metric
+- Implement the `NOM` metric
+- Start to implement the `STAT` metric
+- Add more tests to `SoftwareMetrics`
+- (Medium probability) Improve the `rust-code-analysis` output using `Tokei` as example
+- (Low probability) Start to document the `rust-code-analysis`
+- (Low probability) Implement an stdout version of `dump_json` on `rust-code-analysis`
+- (Low proability) Implement the `pretty` option on `rust-code-analysis`  
+
+### Problems
+
 ## Week-by-week template
 
 ```
