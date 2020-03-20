@@ -77,7 +77,7 @@
 - Fixed a bug that prevented input json files to be loaded correctly on `SoftwareMetrics`
 - Refactored `SoftwareMetrics` README and Makefile
 - Made `SoftwareMetrics` test pass
-- Started to figure out how to oxidize tree-sitter-core
+- Started to figure out how to oxidize `tree-sitter-core`
 - Started to implement the `MI` metric
  
 
