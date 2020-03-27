@@ -103,6 +103,7 @@
 - Implemented the `MI` metric on `rust-code-analysis`
 - Adjusted the `LLOC` and implement the `LOC` on `rust-code-analysis`
 - Fixed the `CLOC` on `rust-code-analysis`
+- Added more operators and operands to the `Halstead` metric on `rust-code-analysis` 
 - Added Github Actions to `tree-sitter-core`
 - Fixed `tree-sitter-core` build for `Rust` stable version
 - Divide `tree-sitter-core` enormous library into smaller files 
