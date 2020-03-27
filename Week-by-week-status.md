@@ -14,7 +14,7 @@
 - Add tests to compare metrics produced by different tools
 - Remove `json` fields that could determine wrong comparisons, such as the filename field
 - Add tests to compare `json` diff produced by the same tools. We expect that for the same metrics there won't be differences.
-- (Low proability) Start to document the `rust-code-analysis`
+- (Low proability) Start to document `rust-code-analysis`
 - (Low probability) Implement an stdout version of `dump_json` and the `pretty` option for `rust-code-analysis`  
 
 ### Problems
@@ -39,7 +39,7 @@
 - Add more tests to compare metrics produced by different tools
 - Fix some bugs and wrong metrics in the `rust-code-analysis` codebase
 - Enhance function spaces and metrics output
-- (Low proability) Start to document the `rust-code-analysis`
+- (Low proability) Start to document `rust-code-analysis`
 - (Low probability) Implement an stdout version of `dump_json` and the `pretty` option for `rust-code-analysis`  
 
 ### Problems
@@ -62,7 +62,7 @@
 - Fix the `Halstead` metric
 - Try to make `SoftwareMetrics` tests pass
 - Improve the `rust-code-analysis` output using `Tokei` as example
-- (Medium proability) Start to document the `rust-code-analysis`
+- (Medium proability) Start to document `rust-code-analysis`
 - (Low probability) Implement an stdout version of `dump_json` and the `pretty` option for `rust-code-analysis`  
 
 ### Problems
@@ -85,12 +85,36 @@
 - Add `resampler.c` and other tests to `SoftwareMetrics`
 - Adjust the `LLOC` and implement the `LOC` on `rust-code-analysis`
 - Implement the `MI` metric
-- (Medium Probability) Implement the `NOM` metric
-- (Medium probability) Start to implement the `STAT` metric
+- (Medium Probability) Implement the `NOM` metric on `rust-code-analysis`
+- (Medium probability) Start to implement the `STAT` metric on `rust-code-analysis`
 - (Low probability) Improve the `rust-code-analysis` output using `Tokei` as example
-- (Low probability) Start to document the `rust-code-analysis`
+- (Low probability) Start to document `rust-code-analysis`
 - (Low probability) Implement an stdout version of `dump_json` on `rust-code-analysis`
 - (Low proability) Implement the `pretty` option on `rust-code-analysis`  
+
+### Problems
+
+## 2020-03-23 --> 2020-03-27
+
+### Done
+- Added `resampler.c` tests to `SoftwareMetrics`
+- Added more assets to `SoftwareMetrics`
+- Removed tests between bugged or no longer developed tools on `SoftwareMetrics`
+- Implemented the `MI` metric on `rust-code-analysis`
+- Adjusted the `LLOC` and implement the `LOC` on `rust-code-analysis`
+- Fixed the `CLOC` on `rust-code-analysis`
+- Added Github Actions to `tree-sitter-core`
+- Fixed `tree-sitter-core` build for the stable version of Rust
+- Divide `tree-sitter-core` enormous library into smaller files 
+
+### To Do
+- Implement the `NOM` metric on `rust-code-analysis`
+- Implement the `STAT` metric on `rust-code-analysis`
+- Implement the `pretty` option on `rust-code-analysis`
+- (Medium probability) Oxidize more `tree-sitter-core`
+- (Medium probability) Implement an stdout version of `dump_json` on `rust-code-analysis
+- (Low probability) Improve the `rust-code-analysis` output using `Tokei` as example
+- (Low probability) Start to document `rust-code-analysis``
 
 ### Problems
 
