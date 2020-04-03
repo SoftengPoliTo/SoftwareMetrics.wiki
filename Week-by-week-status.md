@@ -119,6 +119,26 @@
 
 ### Problems
 
+## 2020-03-30 --> 2020-04-03
+
+### Done
+- Implemented the `NOM` metric on `rust-code-analysis`
+- Implement the `pretty` option on `rust-code-analysis`
+- Fixed `MI` metric on `rust-code-analysis`
+- Fixed some tests on `SoftwareMetrics`
+- Started to improve the `tree-sitter-core`'s CI 
+
+### To Do
+- Add blank lines to `LOC` on `rust-code-analysis`
+- Fix `CLOC` for on `rust-code-analysis`
+- Add more unit-tests on `rust-code-analysis`
+- (Medium probability) Implement an stdout version of `dump_json` on `rust-code-analysis
+- (Low probability) Improve the `rust-code-analysis` output using `Tokei` as example
+- (Low probability) Start to document `rust-code-analysis``
+
+### Problems
+- Slow down caused by discussions related to the improvement of `rust-code-analysis`
+
 ## Week-by-week template
 
 ```
