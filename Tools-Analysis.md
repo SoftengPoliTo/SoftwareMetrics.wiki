@@ -3,7 +3,7 @@ Metrics calculated by each tool
 |                       | Sloc | Lloc |  Cloc | Blank | CC | Halstead | C&K | MI | WMC | NOM |
 |:---------------------:|:----:|:----:|:-----:|:-----:|:--:|:--------:|:---:|:--:|:---:|:---:|
 |         Tokei         |   x  |   x  |   x   |   x   |    |          |     |    |     |     |
-|   rust-code-analysis  |   x  |   x  |   x   |   x   |  x |     x    |     |  x |     |  x  |
+|   Rust Code Analysis  |   x  |   x  |   x   |   x   |  x |     x    |     |  x |     |  x  |
 |          CCCC         |      |      |       |       |  x |          |x (*)|    |  x  |     |
 | Halstead Metrics Tool |      |      |       |       |    |     x    |     |    |     |     |
 |         Lizard        |   x  |   x  |   x   |       |  x |          |     |  x |     |     |
