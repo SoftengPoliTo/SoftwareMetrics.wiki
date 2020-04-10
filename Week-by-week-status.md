@@ -129,8 +129,8 @@
 - Started to improve the `tree-sitter-core`'s CI 
 
 ### To Do
-- Add blank lines to `LOC` on `rust-code-analysis`
-- Fix `CLOC` for on `rust-code-analysis`
+- Add `BLANK` metric to `LOC` on `rust-code-analysis`
+- Fix `CLOC` on `rust-code-analysis`
 - Add more unit-tests on `rust-code-analysis`
 - (Medium probability) Implement an stdout version of `dump_json` on `rust-code-analysis
 - (Low probability) Improve the `rust-code-analysis` output using `Tokei` as example
@@ -138,6 +138,25 @@
 
 ### Problems
 - Slow down caused by discussions related to the improvement of `rust-code-analysis`
+
+## 2020-04-06 --> 2020-04-10
+
+### Done
+- Added `BLANK` metric to `LOC` on `rust-code-analysis`
+- Fixed `CLOC` on `rust-code-analysis`
+- Added more unit-tests on `rust-code-analysis`
+- Cleaned up `SoftwareMetrics` a bit
+
+### To Do
+- Finish to implement the `LLOC` metric
+- Implement an stdout version of `dump_json` on `rust-code-analysis
+- Start to document `rust-code-analysis`
+- (Medium probability) Start to implement other output formats for `rust-code-analysis`
+- (Low probability) Improve the `rust-code-analysis` output using `Tokei` as example
+
+### Problems
+- Slow down caused by discussions related to the improvement of `rust-code-analysis`
+
 
 ## Week-by-week template
 
