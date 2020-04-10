@@ -149,9 +149,10 @@
 
 ### To Do
 - Finish to implement the `LLOC` metric
-- Implement an stdout version of `dump_json` on `rust-code-analysis
+- Implement an stdout version of `dump_json` on `rust-code-analysis`
 - Start to document `rust-code-analysis`
 - (Medium probability) Start to implement other output formats for `rust-code-analysis`
+- (Low probability) Start to implement the `CHANGE` metric
 - (Low probability) Improve the `rust-code-analysis` output using `Tokei` as example
 
 ### Problems
