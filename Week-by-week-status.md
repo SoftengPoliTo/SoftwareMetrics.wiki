@@ -161,7 +161,7 @@
 ## 2020-04-13 --> 2020-04-17
 
 ### Done
-- Finished to implement the `LLOC` metric
+- Finished to implement the `LLOC` metric on `rust-code-analysis`
 - Implemented an stdout version of `dump_json` on `rust-code-analysis`
 - Fixed `BLANK` metric on `rust-code-analysis`
 - Started to document `rust-code-analysis`
