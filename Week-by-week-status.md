@@ -158,6 +158,22 @@
 ### Problems
 - Slow down caused by discussions related to the improvement of `rust-code-analysis`
 
+## 2020-04-13 --> 2020-04-17
+
+### Done
+- Finished to implement the `LLOC` metric
+- Implemented an stdout version of `dump_json` on `rust-code-analysis`
+- Fixed `BLANK` metric on `rust-code-analysis`
+- Started to document `rust-code-analysis`
+
+### To Do
+- Continue to document `rust-code-analysis`
+- Start to implement other output formats for `rust-code-analysis`
+- (Low probability) Start to implement the `CHANGE` metric
+- (Low probability) Improve the `rust-code-analysis` output using `Tokei` as example
+
+### Problems
+
 
 ## Week-by-week template
 
