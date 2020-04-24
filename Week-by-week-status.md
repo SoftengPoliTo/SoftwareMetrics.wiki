@@ -174,6 +174,20 @@
 
 ### Problems
 
+## 2020-04-20 --> 2020-04-24
+
+### Done
+- Refactored and better organized the code of `rust-code-analysis`
+- Dumped function spaces as different output formats (cbor, json, toml, yaml)
+- Continued to document `rust-code-analysis`
+
+### To Do
+- Implement Tokei's tabular output on `rust-code-analysis`
+- Continue to document `rust-code-analysis`
+- (Medium probability) Implement the `CHANGE` metric
+
+### Problems
+
 
 ## Week-by-week template
 
