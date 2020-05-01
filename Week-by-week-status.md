@@ -188,6 +188,19 @@
 
 ### Problems
 
+## 2020-04-27 --> 2020-04-01
+
+### Done
+- Structured how to aggregate metrics between files on `rust-code-analysis`
+- Refactored and better organized the code of `rust-code-analysis`
+- Continued to document `rust-code-analysis`
+
+### To Do
+- Continue to document `rust-code-analysis`
+- (Medium probability) Implement the `CHANGE` metric
+
+### Problems
+
 
 ## Week-by-week template
 
