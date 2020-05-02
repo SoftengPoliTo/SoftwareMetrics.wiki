@@ -196,6 +196,7 @@
 - Continued to document `rust-code-analysis`
 
 ### To Do
+- Add `download artifact` command to `task-boot` in order to deploy `rust-code-analysis` on `Windows`
 - Continue to document `rust-code-analysis`
 - (Medium probability) Implement the `CHANGE` metric
 
