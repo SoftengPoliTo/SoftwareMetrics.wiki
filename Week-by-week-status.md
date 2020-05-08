@@ -196,9 +196,23 @@
 - Continued to document `rust-code-analysis`
 
 ### To Do
-- Add `download artifact` command to `task-boot` in order to deploy `rust-code-analysis` on `Windows`
+- Add the `download artifact` command to `task-boot` in order to deploy `rust-code-analysis` on `Windows`
 - Continue to document `rust-code-analysis`
 - (Medium probability) Implement the `CHANGE` metric
+
+### Problems
+
+## 2020-05-04 --> 2020-05-08
+
+### Done
+- Added the `download artifact` command to `task-boot` in order to deploy `rust-code-analysis` on `Windows`
+- Continued to develop the CI task for Windows deployment
+- Finished to refactor `rust-code-analysis`
+
+### To Do
+- Continue to document the code of `rust-code-analysis`
+- Explain how `rust-code-analysis` is structured and should be used
+- (Low probability) Implement the `CHANGE` metric
 
 ### Problems
 
