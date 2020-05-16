@@ -216,6 +216,20 @@
 
 ### Problems
 
+## 2020-05-11 --> 2020-05-16
+
+### Done
+- Added a documentation site for `rust-code-analysis` using `mdbook`
+- Fixed `CI` problems on `rust-code-analysis`
+- Added more options to `task-boot` in order to simplify the CI of `rust-code-analysis`
+
+### To Do
+- Continue to document the code of `rust-code-analysis`
+- Start to implement tests on `SoftwareMetrics` using `rust-code-analysis`
+- (Low probability) Implement the `CHANGE` metric
+
+### Problems
+
 
 ## Week-by-week template
 
