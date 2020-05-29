@@ -230,6 +230,34 @@
 
 ### Problems
 
+## 2020-05-18 --> 2020-05-22
+
+### Done
+- Continued to document `rust-code-analysis`
+- Refactored some of the `rust-code-analysis` code
+
+### To Do
+- Finish to document the code of `rust-code-analysis`
+- Start to implement tests on `SoftwareMetrics` using `rust-code-analysis`
+- (Low probability) Implement the `Cognitive Complexity` metric
+- (Low probability) Implement the `CHANGE` metric
+
+### Problems
+
+## 2020-05-25 --> 2020-05-29
+
+### Done
+- Finished to document `rust-code-analysis`
+- Moved `web` crate into `rust-code-analysis-cli` workspace
+
+### To Do
+- Start to clean up some API on `rust-code-analysis`
+- Start to implement the `Cognitive Complexity` metric
+- Start to implement tests on `SoftwareMetrics` using `rust-code-analysis`
+- (Low probability) Implement the `CHANGE` metric
+
+### Problems
+
 
 ## Week-by-week template
 
