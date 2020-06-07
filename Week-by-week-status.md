@@ -258,6 +258,19 @@
 
 ### Problems
 
+## 2020-06-01 --> 2020-06-05
+
+### Done
+- Cleaned up some API on `rust-code-analysis`
+- Started to implement the `Cognitive Complexity` metric
+
+### To Do
+- Continue to implement the `Cognitive Complexity` metric
+- Start to implement tests on `SoftwareMetrics` using `rust-code-analysis`
+- (Low probability) Implement the `CHANGE` metric
+
+### Problems
+
 
 ## Week-by-week template
 
