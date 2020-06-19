@@ -269,6 +269,36 @@
 - Start to implement tests on `SoftwareMetrics` using `rust-code-analysis`
 - (Low probability) Implement the `CHANGE` metric
 
+## 2020-06-08 --> 2020-06-12
+
+### Done
+- Finished to implement the `Cognitive Complexity` for Python
+- Added `Python` tests for `Cognitive Complexity`
+- Started to implement a CI task that automatically deploys the documentation of `rust-code-analysis`
+- Added a command line option to print all `rust-code-analysis` supported languages
+
+### To Do
+- Implement the `Cognitive Complexity` metric for `Rust` and `C` languages
+- Implement a `task-boot` command to push commits on a `Git` repository
+- Implement a `task-boot` command to publish `Rust` crates on `crates.io`
+- (Low probability) Implement the `CHANGE` metric
+
+### Problems
+
+## 2020-06-15 --> 2020-06-19
+
+### Done
+- Implemented a `task-boot` command to push commits on a `Git` repository
+- Implemented a `task-boot` command to publish `Rust` crates on `crates.io`
+- Added some `Cognitive Complexity` tests for `Rust`
+- Started to write my section of the paper
+
+### To Do
+- Continue to implement the `Cognitive Complexity` for `Rust` and `C` languages
+- Finish to write my section of the paper
+- Add a CI task to automatically publish `rust-code-analysis` on `crates.io`
+- (Low probability) Implement the `CHANGE` metric
+
 ### Problems
 
 
