@@ -302,6 +302,25 @@
 ### Problems
 
 
+## 2020-06-22 --> 2020-06-26
+
+### Done
+- Implemented the `Cognitive Complexity` metric for `Rust` and `C` languages
+- Finished to write my section of the paper
+- Added a CI task to automatically publish `rust-code-analysis` on `crates.io`
+- Refactored CI tasks a bit
+- Made the function spaces returned by `rust-code-analysis` independent from their parsers 
+
+### To Do
+- Implement some special cases for `Cognitive Complexity`
+- Refactor the `Cognitive Complexity` code
+- Move the code used to dump formats from the library to the command line interface
+- Review my section of the paper
+- (Low probability) Implement the `CHANGE` metric
+
+### Problems
+
+
 ## Week-by-week template
 
 ```
