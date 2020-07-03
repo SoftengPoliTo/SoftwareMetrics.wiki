@@ -313,9 +313,27 @@
 
 ### To Do
 - Implement some special cases for `Cognitive Complexity`
-- Refactor the `Cognitive Complexity` code
+- Refactor `Cognitive Complexity` code
 - Move the code used to dump formats from the library to the command line interface
 - Review my section of the paper
+- (Low probability) Implement the `CHANGE` metric
+
+### Problems
+
+## 2020-06-29 --> 2020-07-03
+
+### Done
+- Implemented some special cases for `Cognitive Complexity`
+- Improved `Halstead` implementation
+- Moved the code used to dump formats from the library to the command line interface
+- Indexed in a better way some pages of the documentation website
+- Reviewed my section of the paper
+
+
+### To Do
+- Refactor `Cognitive Complexity` code
+- Add a way to print `Halstead` operands and operators
+- Fix how `sloc` counts blank lines at the end of a file
 - (Low probability) Implement the `CHANGE` metric
 
 ### Problems
