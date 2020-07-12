@@ -338,6 +338,21 @@
 
 ### Problems
 
+## 2020-07-06 --> 2020-07-12
+
+### Done
+- Refactored `Cognitive Complexity` code
+- Fixed how `sloc` counts blank lines at the end of a file
+- Fixed some `rust-code-analysis` tests
+
+### To Do
+
+- Add a way to print `Halstead` operands and operators
+- Start to implement some tests in order to compare different languages
+- (Low probability) Implement the `CHANGE` metric
+
+### Problems
+
 
 ## Week-by-week template
 
