@@ -338,7 +338,7 @@
 
 ### Problems
 
-## 2020-07-06 --> 2020-07-12
+## 2020-07-06 --> 2020-07-10
 
 ### Done
 - Refactored `Cognitive Complexity` code
@@ -352,6 +352,23 @@
 - (Low probability) Implement the `CHANGE` metric
 
 ### Problems
+
+## 2020-07-13 --> 2020-07-17
+
+### Done
+- Added a way to represent pointers as arrays in `cbindgen`
+- Fixed some `rust-av` issues
+- Started to implement a function to print `Halstead` operands and operators
+- Started to document `rust-av` structures and methods
+
+### To Do
+- Start to implement some tests in order to compare different languages
+- Continue to implement a function to print `Halstead` operands and operators
+- Continue to document `rust-av`
+- (Low probability) Implement the `CHANGE` metric
+
+### Problems
+- Slowing down the pace due to summer holidays
 
 
 ## Week-by-week template
