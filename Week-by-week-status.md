@@ -371,6 +371,25 @@
 - Slowing down the pace due to summer holidays
 
 
+### Problems
+
+## 2020-07-20 --> 2020-07-24
+
+### Done
+- Refactored `SoftwareMetrics` code
+- Fixed `SoftwareMetrics` tests
+- Continued to document `rust-av`
+
+### To Do
+- Add some usage example to the paper
+- Continue to implement some tests in order to compare different languages
+- Continue to document `rust-av`
+- (Low probability) Implement the `CHANGE` metric
+
+### Problems
+- Slowing down the pace due to summer holidays
+
+
 ## Week-by-week template
 
 ```
