@@ -393,13 +393,13 @@
 
 ### Done
 - Added some `rust-code-analysis` use cases to the paper
-- Started to implement the code to compare projects written in different programming languages
+- Started to implement the code to compare projects written in different programming languages on `SoftwareMetrics`
 - Continued to document `rust-av`
 
 ### To Do
 - Fix wrong metrics on `rust-code-analysis`
 - Merge old `rust-code-analysis` pull requests
-- Finish to implement the code to compare projects written in different programming language
+- Finish to implement the code to compare projects written in different programming language on `SoftwareMetrics`
 - (Low probability) Implement the `CHANGE` metric
 
 ### Problems
@@ -411,7 +411,7 @@
 ### Done
 - Fixed wrong metrics on `rust-code-analysis`
 - Merged old `rust-code-analysis` pull requests
-- Implemented the code to compare projects written in different programming language on `Software Metrics`
+- Implemented the code to compare projects written in different programming language on `SoftwareMetrics`
 
 ### To Do
 
