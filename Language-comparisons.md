@@ -57,20 +57,25 @@ For what concerns the programming languages, we was restricted to use a limited 
 
 # Json Structure of Computed Metrics
 
-The metrics computed for each algorithm are described in the `README` of our repository (**TODO: explain metrics in a detailed way within the paper**).
+The types of metrics computed for each algorithm are described in the `README` of our repository (**TODO: explain metrics in a detailed way within the paper**).
 
-We have set the `rust-code-analysis` flag that exports metrics as json files. Then, through a Python script called `analyzer.py`, we have enriched the structure of the `rust-code-analysis` json file in order to consider also the global metrics obtained aggregating the single metrics computed on the different files from the same directory. Other than that, in this new version, the metrics of each file of a directory are listed as a `json` array.
+We have set `rust-code-analysis` to export metrics as a `json` file. Then, through a Python script called `analyzer.py`, we have enriched the structure of each `json` file produced by `rust-code-analysis` such that it was possible to analyze the global metrics obtained aggregating metrics from different files contained in the same directory.   
+In addition, a `json` array has been added to this new `json` version containing all metrics computed for each file of a directory.
 
-In our case though, this new json file version is not fully exploited because each algorithm is processed one at a time and independent from the others.
+For our comparisons though, the additional global data computed by the `analyzer.py` script are not necessary at all, since the analyzed algorithms are processed one at a time and there is no correlation among them, practically they are all independent of each other.
 
+Output `json` files are contained in the `Results` directory of our repository.
 
-# Comparison Script structure
+# Comparison script structure
 
-The `compare.py` script is written in `Python` and do the following steps:
+The `Python` script that executes the various comparisons is called `compare.py`. To simplify the entire comparison process, we have introduced the _configuration_ concept.  
+A _configuration_ is nothing less than a pair of different programming language versions of the same algorithm.
 
- For each sample files 
+For each configuration, the script runs the following steps:
 
+1. Computes the metrics for the two files of a configuration calling the `analyzer.py` script
+2. Loads the two `json` files from the `Results` directory and compares them producing a json file of differences
+3. Deletes from the `json` file of differences all local metrics (the ones computed by `rust-code-analysis` for each subspace)
+4. Saves the `json` file of differences, now containing only global file metrics, in the `Compare` directory
 
-
-
-
+The `json` file of differences is produced using a `JavaScript` program called `json-diff` that can be easily downloaded and built using the `npm` package manager.
