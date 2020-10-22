@@ -79,3 +79,20 @@ For each configuration, the script runs the following steps:
 4. Saves the `json` file of differences, now containing only global file metrics, in the `Compare` directory
 
 The `json` file of differences is produced using a `JavaScript` program called `json-diff` that can be easily downloaded and built using the `npm` package manager.
+
+
+# Source files resume
+
+|       Name      |                                                                         analyzer.py                                                                         |
+|:---------------:|:-----------------------------------------------------------------------------------------------------------------------------------------------------------:|
+|   Description   | Runs `rust-code-analysis` in order to compute the various metrics, formats the output json files in a certain way, and saves them in a determined directory |
+|    Reference    |                                           https://github.com/SoftengPoliTo/SoftwareMetrics/blob/master/analyzer.py                                          |
+| Characteristics |     Analyzes the parameters passed as input to evaluate their correctness, contains some debug code   to detect implementation errors in an easier way      |
+
+|       Name      |                                    compare.py                                   |
+|:---------------:|:-------------------------------------------------------------------------------:|
+|   Description   |         Executes the comparisons between various language configurations        |
+|    Reference    |     https://github.com/SoftengPoliTo/SoftwareMetrics/blob/master/compare.py     |
+| Characteristics | Makes the difference between two json files and outputs the resultant json file |
+
+
