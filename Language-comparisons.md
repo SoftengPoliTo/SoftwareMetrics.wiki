@@ -91,7 +91,7 @@ For each configuration, the script runs the following steps:
 The `json` file of differences is produced using a `JavaScript` program called `json-diff` that can be easily downloaded and built using the `npm` package manager.
 
 
-# Source files resume
+# Source Codes Resume
 
 |       Name      |                                                                         analyzer.py                                                                         |
 |:---------------:|:-----------------------------------------------------------------------------------------------------------------------------------------------------------:|
@@ -104,5 +104,43 @@ The `json` file of differences is produced using a `JavaScript` program called `
 |   Description   |         Executes the comparisons between various language configurations        |
 |    Reference    |     https://github.com/SoftengPoliTo/SoftwareMetrics/blob/master/compare.py     |
 | Characteristics | Makes the difference between two json files and outputs the resultant json file |
+
+# Input Algorithms Resume
+
+The implementation of the input algorithms, with relative comments to the code, can be found on the [Energy-Languages](https://github.com/greensoftwarelab/Energy-Languages) repository in the directories associated to the supported programming languages.
+
+|     Name    |                                              binarytrees                                             |
+|:-----------:|:----------------------------------------------------------------------------------------------------:|
+| Description |                            Allocate and deallocate many many binary trees                            |
+|  Reference  | https://benchmarksgame-team.pages.debian.net/benchmarksgame/description/binarytrees.html#binarytrees |
+
+
+|     Name    |                                              fannkuch-redux                                              |
+|:-----------:|:--------------------------------------------------------------------------------------------------------:|
+| Description |                                  Indexed-access to tiny integer-sequence                                 |
+|  Reference  | https://benchmarksgame-team.pages.debian.net/benchmarksgame/description/fannkuchredux.html#fannkuchredux |
+
+|     Name    |                                           fasta                                          |
+|:-----------:|:----------------------------------------------------------------------------------------:|
+| Description |                          Generate and write random DNA sequences                         |
+|  Reference  | https://benchmarksgame-team.pages.debian.net/benchmarksgame/description/fasta.html#fasta |
+
+|     Name    |                                             k-nucleotide                                             |
+|:-----------:|:----------------------------------------------------------------------------------------------------:|
+| Description |                               Hashtable update and k-nucleotide strings                              |
+|  Reference  | https://benchmarksgame-team.pages.debian.net/benchmarksgame/description/knucleotide.html#knucleotide |
+
+|     Name    |                                             mandlebrot                                             |
+|:-----------:|:--------------------------------------------------------------------------------------------------:|
+| Description |                            Generate Mandelbrot set portable bitmap file                            |
+|  Reference  | https://benchmarksgame-team.pages.debian.net/benchmarksgame/description/mandelbrot.html#mandelbrot |
+
+|     Name    |                                          n-body                                          |
+|:-----------:|:----------------------------------------------------------------------------------------:|
+| Description |                            Double-precision N-body simulation                            |
+|  Reference  | https://benchmarksgame-team.pages.debian.net/benchmarksgame/description/nbody.html#nbody |
+
+
+
 
 
