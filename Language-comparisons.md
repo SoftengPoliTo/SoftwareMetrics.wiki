@@ -26,6 +26,16 @@ From our point of view instead, we have decided to adopt, and personally extend,
 * Useful and clear error messages
 * Good documentation
 
+# Why have we decided to modify and extend the json files produced by rust-code-analysis?
+
+We have decided to modify the output produced by `rust-code-analysis` for the following reasons:
+
+- Change the names of the metrics which are not coherent with the ones present in scientific literature
+- Change the type of data associated to a metric. Indeed, `rust-code-analysis` returns floating point values instead of integers because aims at being as versatile as possible
+- Aggregate the metrics of each source code present in a directory within a single json-object containing not only the result of this aggregation but also the respective metrics of each file. This additional data allow to obtain a more general prospect on the quality of a project written in a determined programming language.
+
+**FIXME: In our experiment, data aggregation is NOT considered, so I don't know if we should mention it between the main reasons**
+
 # Comparisons Algorithms and Languages
 
 We are comparing 9 simple algorithms written each in 5 different languages. All implementations of these algorithms have been taken from this (https://github.com/greensoftwarelab/Energy-Languages)[https://github.com/greensoftwarelab/Energy-Languages] repository that has been chosen because it is actively maintained and whose algorithms are adopted by a great variety of other projects for tests and benchmarking purposes.
