@@ -140,6 +140,20 @@ The implementation of the input algorithms, with relative comments to the code, 
 | Description |                            Double-precision N-body simulation                            |
 |  Reference  | https://benchmarksgame-team.pages.debian.net/benchmarksgame/description/nbody.html#nbody |
 
+|     Name    |                                             regex-redux                                            |
+|:-----------:|:--------------------------------------------------------------------------------------------------:|
+| Description |                           Match DNA 8-mers and substitute magic patterns                           |
+|  Reference  | https://benchmarksgame-team.pages.debian.net/benchmarksgame/description/regexredux.html#regexredux |
+
+|     Name    |                                      reverse-complement                                      |
+|:-----------:|:--------------------------------------------------------------------------------------------:|
+| Description |                      Read DNA sequences - write their reverse-complement                     |
+|  Reference  | https://benchmarksgame-team.pages.debian.net/benchmarksgame/description/revcomp.html#revcomp |
+
+|     Name    |                                              spectral-norm                                             |
+|:-----------:|:------------------------------------------------------------------------------------------------------:|
+| Description |                                    Eigenvalue using the power method                                   |
+|  Reference  | https://benchmarksgame-team.pages.debian.net/benchmarksgame/description/spectralnorm.html#spectralnorm |
 
 
 
